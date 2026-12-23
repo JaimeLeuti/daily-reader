@@ -1,4 +1,15 @@
 {
+  "2026-12-22": {
+    "words": ["年纪", "匆忙", "递", "退休", "观察", "谨慎", "拆", "零件", "合同", "运气", "忍不住", "果然", "秘密", "宝贵"],
+    "owner_story": {
+      "subject": "Zhang Ruimin and Haier",
+      "type": "how one company runs itself"
+    },
+    "wild_card": {
+      "subject": "Bai Juyi: Winter Solstice Night at Handan",
+      "type": "poem"
+    }
+  },
   "2026-12-23": {
     "words": ["经营", "陌生", "犹豫", "观察", "谨慎", "承担", "宝贵", "智慧"],
     "finance": "How the three statements connect",

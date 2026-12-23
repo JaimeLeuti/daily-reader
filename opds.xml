@@ -22,4 +22,12 @@
     <content type="text">Chinese, world news, finance and a wild card.</content>
     <link rel="http://opds-spec.org/acquisition/open-access" type="application/epub+zip" href="https://jaimeleuti.github.io/daily-reader/issues/2026-12-23-daily-reader.epub"/>
   </entry>
+  <entry>
+    <title>2026-12-22 Daily Reader</title>
+    <id>urn:daily-reader:2026-12-22</id>
+    <updated>2026-12-22T06:00:00Z</updated>
+    <author><name>Daily Reader</name></author>
+    <content type="text">Chinese, world news, finance and a wild card.</content>
+    <link rel="http://opds-spec.org/acquisition/open-access" type="application/epub+zip" href="https://jaimeleuti.github.io/daily-reader/issues/2026-12-22-daily-reader.epub"/>
+  </entry>
 </feed>
