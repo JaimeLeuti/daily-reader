@@ -3,5 +3,16 @@
     "words": ["经营", "陌生", "犹豫", "观察", "谨慎", "承担", "宝贵", "智慧"],
     "finance": "How the three statements connect",
     "wild_card": "Zhuangzi: Cook Ding"
+  },
+  "2026-12-24": {
+    "words": ["经营", "陌生", "对手", "躲", "悄悄", "犹豫", "温暖", "口味", "仿佛", "沉默", "承认", "成本", "珍惜"],
+    "owner_story": {
+      "subject": "Berkshire and See's Candies",
+      "type": "one deal from start to finish"
+    },
+    "wild_card": {
+      "subject": "Kepler and the six-cornered snowflake",
+      "type": "science oddity"
+    }
   }
 }
