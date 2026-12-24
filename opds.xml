@@ -7,24 +7,24 @@
   <link rel="self" type="application/atom+xml;profile=opds-catalog;kind=acquisition" href="https://jaimeleuti.github.io/daily-reader/opds.xml"/>
   <link rel="start" type="application/atom+xml;profile=opds-catalog;kind=acquisition" href="https://jaimeleuti.github.io/daily-reader/opds.xml"/>
   <entry>
-    <title>24 Dec Daily Reader</title>
+    <title>24/12/26</title>
     <id>urn:daily-reader:2026-12-24</id>
     <updated>2026-12-24T06:00:00Z</updated>
     <content type="text">Chinese, world news, finance and a wild card.</content>
-    <link rel="http://opds-spec.org/acquisition/open-access" type="application/epub+zip" href="https://jaimeleuti.github.io/daily-reader/issues/24-Dec-2026-daily-reader.epub"/>
+    <link rel="http://opds-spec.org/acquisition/open-access" type="application/epub+zip" href="https://jaimeleuti.github.io/daily-reader/issues/24-12-26.epub"/>
   </entry>
   <entry>
-    <title>23 Dec Daily Reader</title>
+    <title>23/12/26</title>
     <id>urn:daily-reader:2026-12-23</id>
     <updated>2026-12-23T06:00:00Z</updated>
     <content type="text">Chinese, world news, finance and a wild card.</content>
-    <link rel="http://opds-spec.org/acquisition/open-access" type="application/epub+zip" href="https://jaimeleuti.github.io/daily-reader/issues/23-Dec-2026-daily-reader.epub"/>
+    <link rel="http://opds-spec.org/acquisition/open-access" type="application/epub+zip" href="https://jaimeleuti.github.io/daily-reader/issues/23-12-26.epub"/>
   </entry>
   <entry>
-    <title>22 Dec Daily Reader</title>
+    <title>22/12/26</title>
     <id>urn:daily-reader:2026-12-22</id>
     <updated>2026-12-22T06:00:00Z</updated>
     <content type="text">Chinese, world news, finance and a wild card.</content>
-    <link rel="http://opds-spec.org/acquisition/open-access" type="application/epub+zip" href="https://jaimeleuti.github.io/daily-reader/issues/22-Dec-2026-daily-reader.epub"/>
+    <link rel="http://opds-spec.org/acquisition/open-access" type="application/epub+zip" href="https://jaimeleuti.github.io/daily-reader/issues/22-12-26.epub"/>
   </entry>
 </feed>

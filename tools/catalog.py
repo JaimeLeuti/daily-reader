@@ -2,13 +2,13 @@
 import glob, os
 from datetime import datetime
 BASE = "https://jaimeleuti.github.io/daily-reader/"
-def day(f): return datetime.strptime(os.path.basename(f)[:11], "%d-%b-%Y")
+def day(f): return datetime.strptime(os.path.basename(f), "%d-%m-%y.epub")
 def stamp(f): return f"{day(f):%Y-%m-%d}"
-files = sorted(glob.glob("issues/*-daily-reader.epub"), key=day, reverse=True)[:14]
+files = sorted(glob.glob("issues/*.epub"), key=day, reverse=True)[:14]
 K = "application/atom+xml;profile=opds-catalog;kind=acquisition"
 entries = "".join(f"""
   <entry>
-    <title>{day(f):%d %b} Daily Reader</title>
+    <title>{day(f):%d/%m/%y}</title>
     <id>urn:daily-reader:{stamp(f)}</id>
     <updated>{stamp(f)}T06:00:00Z</updated>
     <content type="text">Chinese, world news, finance and a wild card.</content>

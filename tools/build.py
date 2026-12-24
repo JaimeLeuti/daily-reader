@@ -6,8 +6,8 @@ from datetime import date
 import xml.dom.minidom as minidom
 data = json.load(open(sys.argv[1], encoding="utf-8"))
 D = data["date"]; S = date.fromisoformat(D)
-# Day and month first, no author: the e-reader only shows the start of a name.
-T = f"{S:%d %b} Daily Reader"; OUT = f"issues/{S:%d-%b-%Y}-daily-reader.epub"
+# The name is only the date, with no author: the e-reader shows just the start of a name.
+T = f"{S:%d/%m/%y}"; OUT = f"issues/{S:%d-%m-%y}.epub"
 C = [(s["title"].replace("&amp;", "&").replace("&", "&amp;"), s["html"]) for s in data["sections"]]
 CSS = """body{margin:0 .3em;line-height:1.45}h1{font-size:1.3em;margin:.2em 0 .6em}h2{font-size:1.05em;margin:1em 0 .2em}p{margin:0 0 .7em}.zh{font-size:1.15em;line-height:1.7}.s{font-size:.85em}"""
 def X(t,b): return f'<?xml version="1.0" encoding="UTF-8"?>\n<!DOCTYPE html>\n<html xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops" lang="en" xml:lang="en"><head><title>{t}</title><link rel="stylesheet" type="text/css" href="s.css"/></head><body>{b}</body></html>'
