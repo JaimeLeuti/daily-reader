@@ -19,7 +19,9 @@ One issue a day, dated for the morning it will be read. About 12 to 15 minutes i
 - Neutral on politics. No em dashes. Plain, warm language.
 - Recheck the pinyin and every number.
 - This repo is public: no personal details about the reader.
+- Naming: titles start with day and month ("24 Dec Daily Reader"), files are "24-Dec-2026-daily-reader.epub", and there is no author field, because the e-reader only shows the start of a name. `tools/build.py` and `tools/catalog.py` do this from the date in content.json, which stays YYYY-MM-DD, as do the keys in `log.json`.
 
 ## Feedback so far
 - 23 Dec 2026: first issue. Format approved, no changes yet.
 - 23 Dec 2026, after reading: liked it a lot but finished it very fast, so make it longer. Chinese up to double. News perfect, cover everything important in the right amount. Finance concept with interview question dropped: too much like studying, confusing on an e-reader. Replaced with stories and insights about owners and deals. Wild card good.
+- 24 Dec 2026: names were cut off on the reader, so the day and month now come first.

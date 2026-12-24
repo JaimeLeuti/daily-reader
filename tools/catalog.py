@@ -1,15 +1,16 @@
 """Rebuild opds.xml from the newest 14 EPUBs in issues/. Run from the repo root."""
 import glob, os
+from datetime import datetime
 BASE = "https://jaimeleuti.github.io/daily-reader/"
-files = sorted(glob.glob("issues/*-daily-reader.epub"), reverse=True)[:14]
-def stamp(f): return os.path.basename(f)[:10]
+def day(f): return datetime.strptime(os.path.basename(f)[:11], "%d-%b-%Y")
+def stamp(f): return f"{day(f):%Y-%m-%d}"
+files = sorted(glob.glob("issues/*-daily-reader.epub"), key=day, reverse=True)[:14]
 K = "application/atom+xml;profile=opds-catalog;kind=acquisition"
 entries = "".join(f"""
   <entry>
-    <title>{stamp(f)} Daily Reader</title>
+    <title>{day(f):%d %b} Daily Reader</title>
     <id>urn:daily-reader:{stamp(f)}</id>
     <updated>{stamp(f)}T06:00:00Z</updated>
-    <author><name>Daily Reader</name></author>
     <content type="text">Chinese, world news, finance and a wild card.</content>
     <link rel="http://opds-spec.org/acquisition/open-access" type="application/epub+zip" href="{BASE}{f}"/>
   </entry>""" for f in files)
