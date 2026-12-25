@@ -21,7 +21,7 @@ One issue a day, dated for the morning it will be read. About 12 to 15 minutes i
 - Write everything in original words. No copied sentences, no modern poems or lyrics.
 - Neutral on politics. No em dashes. Plain, warm language.
 - Recheck the pinyin and every number.
-- This repo is public: no personal details about the reader.
+- This repo is public: no personal details about the reader. One exception, agreed by the reader: the last section, "The One Thing", names the actual task.
 - Naming: the title is only the date as "24/12/26", files are "24-12-26.epub", and there is no author field, because the e-reader only shows the start of a name. `tools/build.py` and `tools/catalog.py` do this from the date in content.json, which stays YYYY-MM-DD, as do the keys in `log.json`.
 
 ## Feedback so far
@@ -29,3 +29,4 @@ One issue a day, dated for the morning it will be read. About 12 to 15 minutes i
 - 23 Dec 2026, after reading: liked it a lot but finished it very fast, so make it longer. Chinese up to double. News perfect, cover everything important in the right amount. Finance concept with interview question dropped: too much like studying, confusing on an e-reader. Replaced with stories and insights about owners and deals. Wild card good.
 - 24 Dec 2026: names were cut off on the reader, so an issue is now named only by its date, 24/12/26.
 - 25 Dec 2026: the first three stories were too alike, with the same kind of hero and the same words coming back. The Chinese stories are now planned and written ahead in `stories/`, with serials and a gradual rise in length and level.
+- 25 Dec 2026: "The One Thing" should name the actual task in the issue instead of a vague version. The daily message should only say that the issue is ready.
