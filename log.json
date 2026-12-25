@@ -25,5 +25,16 @@
       "subject": "Kepler and the six-cornered snowflake",
       "type": "science oddity"
     }
+  },
+  "2026-12-25": {
+    "words": ["胡子", "匆忙", "催", "悄悄", "秘密", "怀疑", "忍不住", "包裹", "果然", "意外", "拆"],
+    "owner_story": {
+      "subject": "Leonardo Del Vecchio and Luxottica",
+      "type": "founder biography"
+    },
+    "wild_card": {
+      "subject": "雪中送炭: charcoal in the snow",
+      "type": "Chinese saying"
+    }
   }
 }

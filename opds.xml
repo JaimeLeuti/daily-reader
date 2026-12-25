@@ -2,10 +2,17 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
   <id>urn:daily-reader:catalog</id>
   <title>Daily Reader</title>
-  <updated>2026-12-24T06:00:00Z</updated>
+  <updated>2026-12-25T06:00:00Z</updated>
   <author><name>Daily Reader</name></author>
   <link rel="self" type="application/atom+xml;profile=opds-catalog;kind=acquisition" href="https://jaimeleuti.github.io/daily-reader/opds.xml"/>
   <link rel="start" type="application/atom+xml;profile=opds-catalog;kind=acquisition" href="https://jaimeleuti.github.io/daily-reader/opds.xml"/>
+  <entry>
+    <title>25/12/26</title>
+    <id>urn:daily-reader:2026-12-25</id>
+    <updated>2026-12-25T06:00:00Z</updated>
+    <content type="text">Chinese, world news, finance and a wild card.</content>
+    <link rel="http://opds-spec.org/acquisition/open-access" type="application/epub+zip" href="https://jaimeleuti.github.io/daily-reader/issues/25-12-26.epub"/>
+  </entry>
   <entry>
     <title>24/12/26</title>
     <id>urn:daily-reader:2026-12-24</id>
