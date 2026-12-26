@@ -11,7 +11,7 @@ entries = "".join(f"""
     <title>{day(f):%d/%m/%y}</title>
     <id>urn:daily-reader:{stamp(f)}</id>
     <updated>{stamp(f)}T06:00:00Z</updated>
-    <content type="text">Chinese, world news, finance and a wild card.</content>
+    <content type="text">Chinese, world news, How They Did It and a wild card.</content>
     <link rel="http://opds-spec.org/acquisition/open-access" type="application/epub+zip" href="{BASE}{f}"/>
   </entry>""" for f in files)
 open("opds.xml", "w", encoding="utf-8").write(f"""<?xml version="1.0" encoding="UTF-8"?>

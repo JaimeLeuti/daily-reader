@@ -1,6 +1,7 @@
 {
   "2026-12-22": {
     "words": ["年纪", "匆忙", "递", "退休", "观察", "谨慎", "拆", "零件", "合同", "运气", "忍不住", "果然", "秘密", "宝贵"],
+    "news": ["The Gulf: ships, missiles and a blockade", "Ukraine: the bridge to Crimea", "United Nations: nobody can agree on a boss", "Israel and Gaza: a new leader goes to Florida", "Sudan: a football field in Nyala", "DR Congo: Ebola and the fighting", "Malaysia: a government loses a partner", "Markets: up, with one eye on rates", "Technology: the agents who planned a wedding"],
     "owner_story": {
       "subject": "Zhang Ruimin and Haier",
       "type": "how one company runs itself"
@@ -12,11 +13,13 @@
   },
   "2026-12-23": {
     "words": ["经营", "陌生", "犹豫", "观察", "谨慎", "承担", "宝贵", "智慧"],
+    "news": ["Ukraine: strikes before the truce", "US and China: the chip bill", "Markets: nerves before inflation data", "Iran: pressure without a plan", "Philippines: a new vice president"],
     "finance": "How the three statements connect",
     "wild_card": "Zhuangzi: Cook Ding"
   },
   "2026-12-24": {
     "words": ["经营", "陌生", "对手", "躲", "悄悄", "犹豫", "温暖", "口味", "仿佛", "沉默", "承认", "成本", "珍惜"],
+    "news": ["Ukraine: a deadly day before the truce", "The Gulf: tankers under attack", "US and China: a deadline on chips", "Markets: inflation is still sticky", "Niger and Nigeria: people nobody will claim", "Sudan: still being uprooted", "Argentina: verdicts over Maradona's death", "Cinema: Clint Eastwood dies at 96", "Science: an early way out of Africa"],
     "owner_story": {
       "subject": "Berkshire and See's Candies",
       "type": "one deal from start to finish"
@@ -28,6 +31,7 @@
   },
   "2026-12-25": {
     "words": ["胡子", "匆忙", "催", "悄悄", "秘密", "怀疑", "忍不住", "包裹", "果然", "意外", "拆"],
+    "news": ["Ukraine: the truce is mostly holding", "US and China: six more months of truce", "Pakistan: a bomb at a funeral", "Middle East: strikes on Christmas Eve", "Markets: a cheerful half day", "Technology: Dutch court stops Meta's smart glasses", "Chile: a giant copper mine is shut", "Peru and Brazil: a hard start to summer", "Science: chatbots that give in", "Vatican: \"no longer alone\""],
     "owner_story": {
       "subject": "Leonardo Del Vecchio and Luxottica",
       "type": "founder biography"
@@ -39,9 +43,11 @@
   },
   "2026-12-26": {
     "words": ["退休", "催", "年纪", "鼓掌", "承认", "沉默", "救", "遗憾", "运气", "志愿者", "亲自", "承担"],
+    "news": ["Ukraine: missiles an hour after the truce", "US and China: Trump says he'll sign the chip bill", "The Gulf: ships still under attack", "Nigeria: a deadly crush at a Christmas charity event", "Sudan: the war touches Ethiopia", "Japan and South Korea: two big data leaks", "Markets: closed, after a wild year for oil", "China: a rare virus returns", "Vatican: the Pope's wake-up call"],
     "owner_story": {
       "subject": "Arnold Weinstock, GEC and the collapse of Marconi",
-      "type": "a failure and why it happened"
+      "type": "a failure and why it happened",
+      "method": "selling the core to bet on one boom"
     },
     "wild_card": {
       "subject": "Mary Somerville",
