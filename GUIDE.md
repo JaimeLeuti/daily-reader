@@ -30,3 +30,4 @@ One issue a day, dated for the morning it will be read. About 12 to 15 minutes i
 - 24 Dec 2026: names were cut off on the reader, so an issue is now named only by its date, 24/12/26.
 - 25 Dec 2026: the first three stories were too alike, with the same kind of hero and the same words coming back. The Chinese stories are now planned and written ahead in `stories/`, with serials and a gradual rise in length and level.
 - 25 Dec 2026: "The One Thing" should name the actual task in the issue instead of a vague version. The daily message should only say that the issue is ready.
+- 26 Dec 2026: Chinese is perfect. The news felt like updates on the same few stories, mostly war and conflict: he wants more interesting and varied news, including developments and progress, and it can be a bit longer so he can choose what to read. Owner's stories are nice but getting repetitive and should be more insightful. A new plan for both sections is being agreed with him.
