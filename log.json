@@ -36,5 +36,16 @@
       "subject": "雪中送炭: charcoal in the snow",
       "type": "Chinese saying"
     }
+  },
+  "2026-12-26": {
+    "words": ["退休", "催", "年纪", "鼓掌", "承认", "沉默", "救", "遗憾", "运气", "志愿者", "亲自", "承担"],
+    "owner_story": {
+      "subject": "Arnold Weinstock, GEC and the collapse of Marconi",
+      "type": "a failure and why it happened"
+    },
+    "wild_card": {
+      "subject": "Mary Somerville",
+      "type": "historical figure"
+    }
   }
 }
