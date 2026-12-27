@@ -53,5 +53,18 @@
       "subject": "Mary Somerville",
       "type": "historical figure"
     }
+  },
+  "2026-12-27": {
+    "words": ["资料", "删除", "严肃", "项目", "兼职", "临时", "立即", "借口", "注册", "账户", "要是"],
+    "news": ["SAP wants to buy a seven-year-old Paris startup for about €3 billion", "Italy has a Formula One champion again, and he's 20", "Sixteen thousand whales have moved into a new neighbourhood", "A proof that computers accept and no human understands", "Less foreign money goes to China, but more of it goes into high tech", "Finland shoots down what looks like a Russian cruise missile", "Avengers makes $642 million at home in ten days, and it still isn't number one", "Amazon buys the whole output of a nuclear plant for 20 years", "Britain's Christmas bestseller is a book of murder sudokus", "What the American chip law would actually do", "Japan plans to mine the mud six kilometres under the sea", "AI can talk you out of a false belief, especially if you think it's a person", "An honorary degree starts a row about disability", "A flower smaller than a grain of rice hid in a museum for 130 years", "Chinese AI gets a price list for songs"],
+    "owner_story": {
+      "subject": "Kevin Taweel, Jim Ellis and Asurion",
+      "type": "a small or boring business bought and improved",
+      "method": "search fund purchase, then an add-on and vertical integration"
+    },
+    "wild_card": {
+      "subject": "Ise Shrine, rebuilt every 20 years",
+      "type": "philosophical idea"
+    }
   }
 }
