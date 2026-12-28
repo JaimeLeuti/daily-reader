@@ -66,5 +66,18 @@
       "subject": "Ise Shrine, rebuilt every 20 years",
       "type": "philosophical idea"
     }
+  },
+  "2026-12-28": {
+    "words": ["抓", "幅", "绝对", "好奇", "雄伟", "复制", "荣誉", "平常", "瞧", "更加", "或许"],
+    "news": ["A luxury glasses giant buys 500 more shops, and won't say for how much", "A coffee shop in Hong Kong wraps up its signs because they look like a funeral home", "A man paralysed from the shoulders down walks with a robot he moves by thinking", "Jumanji has its best Christmas, and an Italian director fills five cinemas", "Cuba's neighbours offer to step in between Havana and Washington", "Wood you can see through, as strong for its weight as aluminium", "Manchester United finally keep a goal out", "China opens another railway, this time to the sea", "2027 is expected to be the hottest year yet, and by a lot", "Two baboons chose the hard questions when easy food was on offer", "Ukraine hits a missile parts factory using only its own missiles", "Suzhou starts making chips that work with light"],
+    "owner_story": {
+      "subject": "Blackstone and Hilton",
+      "type": "one buyout from purchase to sale",
+      "method": "buying back its own debt at a discount, then growth through franchising"
+    },
+    "wild_card": {
+      "subject": "The pitch drop experiment and John Mainstone",
+      "type": "science oddity"
+    }
   }
 }
