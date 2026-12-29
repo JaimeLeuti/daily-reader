@@ -79,5 +79,18 @@
       "subject": "The pitch drop experiment and John Mainstone",
       "type": "science oddity"
     }
+  },
+  "2026-12-29": {
+    "words": ["账户", "发表", "夸", "勤奋", "谦虚", "沟通", "报告", "出席", "演讲", "严肃"],
+    "news": ["The first ending of Fellini's 8½ has been found, and it's shown in Rimini tonight", "The United States bombs a site in Havana's port, and Cuba breaks off relations", "Nine out of ten humanoid robots shipped this year came from China", "A forearm bone in a Yunnan cave is the first known from a Denisovan", "Serbia's students now have a president too", "Odermatt finally wins the Bormio downhill, after two second places", "The biggest battery in the world will run on rust", "A $60 blood test spots lung cancer by reading light", "Wall Street shrugs at Cuba and worries about chips", "Ford will stop making cars in Germany after a century", "The egg-shaped world beyond Neptune may once have had an ocean", "Thieves used AI to go after more than 50 Chinese payment firms on Christmas Eve", "The fastest-growing internet word of the year is about looking better than others", "A Chinese company finishes the first part of its own satellite network"],
+    "owner_story": {
+      "subject": "Lifco and Boscaro",
+      "type": "how a company repeats one method",
+      "method": "decentralised acquisitions of niche firms at 6 to 8 times profit, paid from cash flow, with put and call options"
+    },
+    "wild_card": {
+      "subject": "Matteo Ricci and the memory palace",
+      "type": "historical figure"
+    }
   }
 }
