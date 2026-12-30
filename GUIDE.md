@@ -40,6 +40,9 @@ One issue a day, dated for the morning it will be read. About 20 minutes in tota
 - This repo is public: no personal details about the reader. One exception, agreed by the reader: the last section, "The One Thing", names the actual task.
 - Naming: the title is only the date as "24/12/26", files are "24-12-26.epub", and there is no author field, because the e-reader only shows the start of a name. `tools/build.py` and `tools/catalog.py` do this from the date in content.json, which stays YYYY-MM-DD, as do the keys in `log.json`.
 
+## One-off requests
+- Issue 2026-12-31, wild card: Maria Montessori and the Montessori method of teaching (who she was, how the method works, and what the evidence says about it). Use it for that date only, even if the type repeats.
+
 ## Feedback so far
 - 23 Dec 2026: first issue. Format approved, no changes yet.
 - 23 Dec 2026, after reading: liked it a lot but finished it very fast, so make it longer. Chinese up to double. News perfect, cover everything important in the right amount. Finance concept with interview question dropped: too much like studying, confusing on an e-reader. Replaced with stories and insights about owners and deals. Wild card good.
