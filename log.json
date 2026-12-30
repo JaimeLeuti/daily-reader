@@ -92,5 +92,18 @@
       "subject": "Matteo Ricci and the memory palace",
       "type": "historical figure"
     }
+  },
+  "2026-12-30": {
+    "words": ["临时", "披", "要是", "瞧", "凭", "轻视", "痛快", "吹", "阻止", "天真"],
+    "news": ["A 20-year-old from India is the new rapid chess world champion, and Carlsen just missed out", "Companies spent $5.2 trillion buying each other this year, and one buyer stands out", "Italy's budget is law: a tax cut for the middle, and a way to retire at 64", "Zombie ants stay at their posts for at least ten months", "Cuba has broken off relations, but nobody has told the American diplomats when to leave", "An app for soap operas in two-minute pieces reaches 50 million people", "India built more clean power in 11 months than ever before, and can't always use it", "The pills that used to be injections", "Somebody walked into a Google test system and copied Gemini's code", "More than half the traffic on a big AI marketplace now goes to one Chinese company", "The American chip law is now real, without the president's name on it", "Britain's graduate jobs are disappearing from the adverts", "A strike on a Yemeni port kills dozens, and the war there is fully back", "A rocket company builds its test site in six months"],
+    "owner_story": {
+      "subject": "NVR and Pulte Homes in the 2008 housing crash",
+      "type": "two companies that faced the same problem and chose differently",
+      "method": "small option deposits on land instead of owning it"
+    },
+    "wild_card": {
+      "subject": "Auld Lang Syne and Robert Burns",
+      "type": "poem"
+    }
   }
 }
