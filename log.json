@@ -105,5 +105,18 @@
       "subject": "Auld Lang Syne and Robert Burns",
       "type": "poem"
     }
+  },
+  "2026-12-31": {
+    "words": ["答应", "移民", "雄伟", "好奇", "安慰", "劝", "立即", "告别", "感想", "平常", "删除", "借口"],
+    "news": ["Resolutions work better than people say, and the usual advice doesn't help much", "Italians went back to the cinema, and a Greek sailor sold the most tickets", "A sponge full of jelly saves eggs dropped from the fourth floor", "Huawei passes a trillion yuan", "America bans betting on wars and deaths", "Spain may get a new prime minister in January", "One famous velociraptor turns out to be four different animals", "BYD's supercar starts at $80,600, and its racing sister beat a Porsche", "Frankenstein's monster goes free tomorrow, at least in America", "Stocks end the year up but nervous, because rates are going the wrong way", "A robot company raises six billion yuan in its first big round", "Singapore takes a chip smuggling case to court", "Burnley win at home after 437 days", "Britain and France don't back Washington over Cuba", "Fourteen hundred prisoners are due to go home for New Year"],
+    "owner_story": {
+      "subject": "Henry Singleton and Teledyne",
+      "type": "how a company repeats one method",
+      "method": "share buybacks by tender offer, after buying companies with expensive shares"
+    },
+    "wild_card": {
+      "subject": "Maria Montessori and the Montessori method",
+      "type": "historical figure"
+    }
   }
 }
