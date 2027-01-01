@@ -118,5 +118,18 @@
       "subject": "Maria Montessori and the Montessori method",
       "type": "historical figure"
     }
+  },
+  "2027-01-01": {
+    "words": ["播放", "老百姓", "常识", "谦虚", "幅", "绝对", "荣誉", "趁", "愤怒", "赔偿", "更加", "抓"],
+    "news": ["From today, Greek children under 15 aren't allowed on social media", "Carlsen wins his tenth blitz title, after telling officials they need babysitting", "Chimpanzees split into two groups, and one began killing the other", "Seoul's stock market more than doubled by June, then gave most of it back", "Life on Mars might be just two millimetres under your boots", "A Chinese chip passes Nvidia inside China's cars", "Leonardo's Last Supper now costs €25, and the fast train to Naples takes a break", "Copper jumps 10% in a day because of a tax that starts this morning", "Google's rivers in Pennsylvania change owner", "The world's emissions are expected to fall a little", "Washington thinks about bombing Iran again, and oil ends the year up 48%", "Two quiet days in Ukraine, if the truce holds", "A Japanese company gives up its old product to fix a problem inside AI servers", "A new face in front of the Vienna Philharmonic this morning", "The first people into 2027, and a parade that has to wait"],
+    "owner_story": {
+      "subject": "Li Ka-shing and the 1979 Hutchison Whampoa purchase",
+      "type": "how someone got a deal others wanted",
+      "method": "seller financing: a 20% deposit and two years to pay"
+    },
+    "wild_card": {
+      "subject": "Why the year starts on 1 January (Segeda, 153 BC)",
+      "type": "history oddity"
+    }
   }
 }
