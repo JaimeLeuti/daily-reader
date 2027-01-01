@@ -51,6 +51,7 @@ One issue a day, dated for the morning it will be read. About 20 minutes in tota
 - 25 Dec 2026: "The One Thing" should name the actual task in the issue instead of a vague version. The daily message should only say that the issue is ready.
 - 26 Dec 2026: Chinese is perfect. The news felt like updates on the same few stories, mostly war and conflict: he wants more interesting and varied news, including developments and progress, and it can be a bit longer so he can choose what to read. Owner's stories are nice but getting repetitive and should be more insightful. Agreed the same day: 12 to 15 varied items covering everything worth knowing, like a good feed and not a TV bulletin, with no long read. The Owner's Story becomes How They Did It: more technical cases of how people achieved things, with real numbers that are explained, and podcast ideas summed up.
 - 26 Dec 2026: an outside audit led to automatic length and order checks, a log of news headlines, stricter sourcing and varied topic searches.
+- 1 Jan 2027: no more daily "issue is ready" message. Send one only if something went wrong, or if he says an issue didn't arrive.
 
 ## Tools (run from the repo root)
 1. `python3 tools/build.py content.json` checks the order, lengths and planned story, then builds the EPUB. If it stops, fix the content. Add `--allow-length` only if a length really can't be fixed.
