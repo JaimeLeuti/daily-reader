@@ -131,5 +131,18 @@
       "subject": "Why the year starts on 1 January (Segeda, 153 BC)",
       "type": "history oddity"
     }
+  },
+  "2027-01-02": {
+    "words": ["沟通", "真实", "夸", "勤奋", "报告", "简直", "资格", "唯一", "各自", "组织", "出席", "演讲"],
+    "news": ["Nigeria's cinemas just had their biggest week, month and year", "China tells its food delivery apps to end the price war", "The United States and Israel are bombing Iran again", "The wind decides the New Year's ski jump, and a 35-year-old wins it", "American startups raised twice as much money as in 2025, and most of it went to one kind of company", "Chinese engineers make hydrogen straight from the sea", "Five American states have declared an emergency over hackers", "It isn't 2027 everywhere: in Thailand it's 2570, and in Ethiopia 2019", "Empty space may have a hidden structure, and CERN may have caught a hint of it", "Warm nights are making good coffee a little worse", "Germany changes some everyday rules on energy", "Two robots folded 3,294 bins in a car factory without a break", "Three things in middle age, and about 13 years without dementia"],
+    "owner_story": {
+      "subject": "TransDigm and Nick Howley",
+      "type": "how a company repeats one method",
+      "method": "pricing power on parts only it makes"
+    },
+    "wild_card": {
+      "subject": "The Mpemba effect",
+      "type": "science oddity"
+    }
   }
 }
